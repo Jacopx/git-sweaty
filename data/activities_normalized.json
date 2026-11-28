@@ -31796,5 +31796,31 @@
     "start_date_local": "2026-11-27T17:02:59Z",
     "type": "Walk",
     "year": 2026
+  },
+  {
+    "date": "2026-11-28",
+    "distance": 7069.4,
+    "elevation_gain": 595.0,
+    "id": "21154108751",
+    "moving_time": 8878.0,
+    "name": "Buona l\u00ec prima \u2600\ufe0f\u2744\ufe0f",
+    "raw_activity_type": "BackcountrySki",
+    "raw_type": "BackcountrySki",
+    "start_date_local": "2026-11-28T10:17:13Z",
+    "type": "BackcountrySki",
+    "year": 2026
+  },
+  {
+    "date": "2026-11-28",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21157933374",
+    "moving_time": 569.0,
+    "name": "Evening Weight Training",
+    "raw_activity_type": "WeightTraining",
+    "raw_type": "WeightTraining",
+    "start_date_local": "2026-11-28T20:40:59Z",
+    "type": "WeightTraining",
+    "year": 2026
   }
 ]
