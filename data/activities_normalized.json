@@ -31816,11 +31816,37 @@
     "elevation_gain": 0.0,
     "id": "21157933374",
     "moving_time": 569.0,
-    "name": "Evening Weight Training",
+    "name": "Esercizi schiena",
     "raw_activity_type": "WeightTraining",
     "raw_type": "WeightTraining",
     "start_date_local": "2026-11-28T20:40:59Z",
     "type": "WeightTraining",
+    "year": 2026
+  },
+  {
+    "date": "2026-11-29",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21161780526",
+    "moving_time": 755.0,
+    "name": "Routine mattutina",
+    "raw_activity_type": "WeightTraining",
+    "raw_type": "WeightTraining",
+    "start_date_local": "2026-11-29T08:09:54Z",
+    "type": "WeightTraining",
+    "year": 2026
+  },
+  {
+    "date": "2026-11-29",
+    "distance": 2976.6,
+    "elevation_gain": 52.0,
+    "id": "21164103900",
+    "moving_time": 2434.0,
+    "name": "Morning Walk",
+    "raw_activity_type": "Walk",
+    "raw_type": "Walk",
+    "start_date_local": "2026-11-29T09:56:53Z",
+    "type": "Walk",
     "year": 2026
   }
 ]
