@@ -31848,5 +31848,31 @@
     "start_date_local": "2026-11-29T09:56:53Z",
     "type": "Walk",
     "year": 2026
+  },
+  {
+    "date": "2026-11-30",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21173489558",
+    "moving_time": 609.0,
+    "name": "Morning Weight Training",
+    "raw_activity_type": "WeightTraining",
+    "raw_type": "WeightTraining",
+    "start_date_local": "2026-11-30T08:00:06Z",
+    "type": "WeightTraining",
+    "year": 2026
+  },
+  {
+    "date": "2026-11-30",
+    "distance": 66047.0,
+    "elevation_gain": 716.0,
+    "id": "21177828535",
+    "moving_time": 10019.0,
+    "name": "Luned\u00ec al fresco \ud83e\udd76",
+    "raw_activity_type": "Ride",
+    "raw_type": "Ride",
+    "start_date_local": "2026-11-30T12:53:26Z",
+    "type": "Ride",
+    "year": 2026
   }
 ]
