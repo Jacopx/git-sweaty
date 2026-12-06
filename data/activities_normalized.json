@@ -31881,10 +31881,23 @@
     "elevation_gain": 898.0,
     "id": "21226911724",
     "moving_time": 8926.0,
-    "name": "Lunch Ride",
+    "name": "Sulla Serra \u2600\ufe0f",
     "raw_activity_type": "Ride",
     "raw_type": "Ride",
     "start_date_local": "2026-12-04T12:49:02Z",
+    "type": "Ride",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-06",
+    "distance": 35508.3,
+    "elevation_gain": 770.0,
+    "id": "21252152115",
+    "moving_time": 6151.0,
+    "name": "Rapido pomeridiano \u2600\ufe0f",
+    "raw_activity_type": "Ride",
+    "raw_type": "Ride",
+    "start_date_local": "2026-12-06T13:47:34Z",
     "type": "Ride",
     "year": 2026
   }
