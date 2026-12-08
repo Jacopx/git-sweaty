@@ -31900,5 +31900,18 @@
     "start_date_local": "2026-12-06T13:47:34Z",
     "type": "Ride",
     "year": 2026
+  },
+  {
+    "date": "2026-12-07",
+    "distance": 10853.1,
+    "elevation_gain": 907.0,
+    "id": "21259396031",
+    "moving_time": 9292.0,
+    "name": "Tour de Faces \ud83c\udfbf",
+    "raw_activity_type": "BackcountrySki",
+    "raw_type": "BackcountrySki",
+    "start_date_local": "2026-12-07T09:10:42Z",
+    "type": "BackcountrySki",
+    "year": 2026
   }
 ]
