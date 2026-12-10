@@ -17184,6 +17184,13 @@
       "subtype": "BackcountrySki",
       "type": "BackcountrySki",
       "year": 2026
+    },
+    {
+      "date": "2026-12-09",
+      "hour": 22,
+      "subtype": "WeightTraining",
+      "type": "WeightTraining",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -38631,11 +38638,20 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 609.0
+        },
+        "2026-12-09": {
+          "activity_ids": [
+            "21290776935"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 600.0
         }
       }
     }
   },
-  "generated_at": "2026-12-09T01:13:25.767402+00:00",
+  "generated_at": "2026-12-10T05:35:06.029672+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/57197",
   "repo": "Jacopx/git-sweaty",
