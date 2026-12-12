@@ -31926,5 +31926,18 @@
     "start_date_local": "2026-12-09T22:30:00Z",
     "type": "WeightTraining",
     "year": 2026
+  },
+  {
+    "date": "2026-12-11",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21305911021",
+    "moving_time": 600.0,
+    "name": "Morning routine",
+    "raw_activity_type": "WeightTraining",
+    "raw_type": "WeightTraining",
+    "start_date_local": "2026-12-11T07:45:00Z",
+    "type": "WeightTraining",
+    "year": 2026
   }
 ]
