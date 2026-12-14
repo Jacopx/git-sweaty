@@ -31939,5 +31939,31 @@
     "start_date_local": "2026-12-11T07:45:00Z",
     "type": "WeightTraining",
     "year": 2026
+  },
+  {
+    "date": "2026-12-13",
+    "distance": 35866.5,
+    "elevation_gain": 607.0,
+    "id": "21332824965",
+    "moving_time": 5397.0,
+    "name": "Sempre sulla mia collinetta preferita",
+    "raw_activity_type": "Ride",
+    "raw_type": "Ride",
+    "start_date_local": "2026-12-13T13:23:04Z",
+    "type": "Ride",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-13",
+    "distance": 2412.4,
+    "elevation_gain": 14.0,
+    "id": "21334291919",
+    "moving_time": 2493.0,
+    "name": "Afternoon Walk",
+    "raw_activity_type": "Walk",
+    "raw_type": "Walk",
+    "start_date_local": "2026-12-13T17:08:41Z",
+    "type": "Walk",
+    "year": 2026
   }
 ]
