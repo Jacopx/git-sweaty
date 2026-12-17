@@ -31978,5 +31978,44 @@
     "start_date_local": "2026-12-14T18:47:01Z",
     "type": "Walk",
     "year": 2026
+  },
+  {
+    "date": "2026-12-16",
+    "distance": 1398.4,
+    "elevation_gain": 7.0,
+    "id": "21373995033",
+    "moving_time": 1269.0,
+    "name": "Evening Walk",
+    "raw_activity_type": "Walk",
+    "raw_type": "Walk",
+    "start_date_local": "2026-12-16T20:42:07Z",
+    "type": "Walk",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-16",
+    "distance": 2645.0,
+    "elevation_gain": 12.0,
+    "id": "21373995060",
+    "moving_time": 1750.0,
+    "name": "Morning Walk",
+    "raw_activity_type": "Walk",
+    "raw_type": "Walk",
+    "start_date_local": "2026-12-16T08:25:39Z",
+    "type": "Walk",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-17",
+    "distance": 4516.3,
+    "elevation_gain": 18.0,
+    "id": "21378974409",
+    "moving_time": 4110.0,
+    "name": "Na Cremonata",
+    "raw_activity_type": "Walk",
+    "raw_type": "Walk",
+    "start_date_local": "2026-12-17T16:03:19Z",
+    "type": "Walk",
+    "year": 2026
   }
 ]

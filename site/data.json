@@ -17219,6 +17219,27 @@
       "subtype": "Walk",
       "type": "Walk",
       "year": 2026
+    },
+    {
+      "date": "2026-12-16",
+      "hour": 20,
+      "subtype": "Walk",
+      "type": "Walk",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-16",
+      "hour": 8,
+      "subtype": "Walk",
+      "type": "Walk",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-17",
+      "hour": 16,
+      "subtype": "Walk",
+      "type": "Walk",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -38609,6 +38630,25 @@
           "distance": 4555.4,
           "elevation_gain": 33.0,
           "moving_time": 3803.0
+        },
+        "2026-12-16": {
+          "activity_ids": [
+            "21373995033",
+            "21373995060"
+          ],
+          "count": 2,
+          "distance": 4043.4,
+          "elevation_gain": 19.0,
+          "moving_time": 3019.0
+        },
+        "2026-12-17": {
+          "activity_ids": [
+            "21378974409"
+          ],
+          "count": 1,
+          "distance": 4516.3,
+          "elevation_gain": 18.0,
+          "moving_time": 4110.0
         }
       },
       "WeightTraining": {
@@ -38715,7 +38755,7 @@
       }
     }
   },
-  "generated_at": "2026-12-16T22:32:41.373172+00:00",
+  "generated_at": "2026-12-17T19:38:04.411826+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/57197",
   "repo": "Jacopx/git-sweaty",
