@@ -32030,5 +32030,18 @@
     "start_date_local": "2026-12-21T08:08:11Z",
     "type": "Walk",
     "year": 2026
+  },
+  {
+    "date": "2026-12-22",
+    "distance": 3751.8,
+    "elevation_gain": 302.0,
+    "id": "21429346515",
+    "moving_time": 2966.0,
+    "name": "Tanto per farsi un giretto",
+    "raw_activity_type": "BackcountrySki",
+    "raw_type": "BackcountrySki",
+    "start_date_local": "2026-12-22T09:26:27Z",
+    "type": "BackcountrySki",
+    "year": 2026
   }
 ]
