@@ -32043,5 +32043,31 @@
     "start_date_local": "2026-12-22T09:26:27Z",
     "type": "BackcountrySki",
     "year": 2026
+  },
+  {
+    "date": "2026-12-22",
+    "distance": 2200.9,
+    "elevation_gain": 9.0,
+    "id": "21436369603",
+    "moving_time": 1741.0,
+    "name": "Night Walk",
+    "raw_activity_type": "Walk",
+    "raw_type": "Walk",
+    "start_date_local": "2026-12-22T21:20:24Z",
+    "type": "Walk",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-23",
+    "distance": 1523.0,
+    "elevation_gain": 70.0,
+    "id": "21440984867",
+    "moving_time": 1594.0,
+    "name": "Sopralluogo",
+    "raw_activity_type": "Walk",
+    "raw_type": "Walk",
+    "start_date_local": "2026-12-23T10:03:54Z",
+    "type": "Walk",
+    "year": 2026
   }
 ]
