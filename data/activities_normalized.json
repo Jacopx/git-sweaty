@@ -32069,5 +32069,18 @@
     "start_date_local": "2026-12-23T10:03:54Z",
     "type": "Walk",
     "year": 2026
+  },
+  {
+    "date": "2026-12-24",
+    "distance": 15339.1,
+    "elevation_gain": 1250.0,
+    "id": "21453982937",
+    "moving_time": 12598.0,
+    "name": "Pointe de la Pierre [2653 m] \u2744\ufe0f\ud83c\udfbf",
+    "raw_activity_type": "BackcountrySki",
+    "raw_type": "BackcountrySki",
+    "start_date_local": "2026-12-24T09:00:33Z",
+    "type": "BackcountrySki",
+    "year": 2026
   }
 ]

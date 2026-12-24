@@ -17268,6 +17268,13 @@
       "subtype": "Walk",
       "type": "Walk",
       "year": 2026
+    },
+    {
+      "date": "2026-12-24",
+      "hour": 9,
+      "subtype": "BackcountrySki",
+      "type": "BackcountrySki",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -36572,6 +36579,15 @@
           "distance": 3751.8,
           "elevation_gain": 302.0,
           "moving_time": 2966.0
+        },
+        "2026-12-24": {
+          "activity_ids": [
+            "21453982937"
+          ],
+          "count": 1,
+          "distance": 15339.1,
+          "elevation_gain": 1250.0,
+          "moving_time": 12598.0
         }
       },
       "Hike": {
@@ -38819,7 +38835,7 @@
       }
     }
   },
-  "generated_at": "2026-12-23T20:30:12.585222+00:00",
+  "generated_at": "2026-12-24T20:31:15.425148+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/57197",
   "repo": "Jacopx/git-sweaty",
