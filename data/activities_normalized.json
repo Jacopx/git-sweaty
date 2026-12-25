@@ -32082,5 +32082,18 @@
     "start_date_local": "2026-12-24T09:00:33Z",
     "type": "BackcountrySki",
     "year": 2026
+  },
+  {
+    "date": "2026-12-25",
+    "distance": 25263.4,
+    "elevation_gain": 515.0,
+    "id": "21462188210",
+    "moving_time": 4366.0,
+    "name": "Ritenetevi tutti augurati \u2744\ufe0f\ud83c\udf84",
+    "raw_activity_type": "Ride",
+    "raw_type": "Ride",
+    "start_date_local": "2026-12-25T10:15:40Z",
+    "type": "Ride",
+    "year": 2026
   }
 ]
