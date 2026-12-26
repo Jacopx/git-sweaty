@@ -32095,5 +32095,18 @@
     "start_date_local": "2026-12-25T10:15:40Z",
     "type": "Ride",
     "year": 2026
+  },
+  {
+    "date": "2026-12-26",
+    "distance": 2460.2,
+    "elevation_gain": 15.0,
+    "id": "21477168086",
+    "moving_time": 2181.0,
+    "name": "Evening Walk",
+    "raw_activity_type": "Walk",
+    "raw_type": "Walk",
+    "start_date_local": "2026-12-26T19:29:16Z",
+    "type": "Walk",
+    "year": 2026
   }
 ]

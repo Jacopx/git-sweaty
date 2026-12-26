@@ -17282,6 +17282,13 @@
       "subtype": "Ride",
       "type": "Ride",
       "year": 2026
+    },
+    {
+      "date": "2026-12-26",
+      "hour": 19,
+      "subtype": "Walk",
+      "type": "Walk",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -38745,6 +38752,15 @@
           "distance": 1523.0,
           "elevation_gain": 70.0,
           "moving_time": 1594.0
+        },
+        "2026-12-26": {
+          "activity_ids": [
+            "21477168086"
+          ],
+          "count": 1,
+          "distance": 2460.2,
+          "elevation_gain": 15.0,
+          "moving_time": 2181.0
         }
       },
       "WeightTraining": {
@@ -38851,7 +38867,7 @@
       }
     }
   },
-  "generated_at": "2026-12-25T20:28:07.586328+00:00",
+  "generated_at": "2026-12-26T19:19:42.087980+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/57197",
   "repo": "Jacopx/git-sweaty",
