@@ -17300,15 +17300,15 @@
     {
       "date": "2026-12-28",
       "hour": 7,
-      "subtype": "WeightTraining",
-      "type": "WeightTraining",
+      "subtype": "PhysicalTherapy",
+      "type": "PhysicalTherapy",
       "year": 2026
     },
     {
       "date": "2026-12-28",
       "hour": 18,
-      "subtype": "WeightTraining",
-      "type": "WeightTraining",
+      "subtype": "PhysicalTherapy",
+      "type": "PhysicalTherapy",
       "year": 2026
     },
     {
@@ -17316,6 +17316,13 @@
       "hour": 20,
       "subtype": "Walk",
       "type": "Walk",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-29",
+      "hour": 19,
+      "subtype": "PhysicalTherapy",
+      "type": "PhysicalTherapy",
       "year": 2026
     }
   ],
@@ -36816,6 +36823,27 @@
           "moving_time": 5248.0
         }
       },
+      "PhysicalTherapy": {
+        "2026-12-28": {
+          "activity_ids": [
+            "21500081653",
+            "21500087713"
+          ],
+          "count": 2,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 1200.0
+        },
+        "2026-12-29": {
+          "activity_ids": [
+            "21513137056"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 600.0
+        }
+      },
       "Pickleball": {
         "2026-04-22": {
           "activity_ids": [
@@ -38909,21 +38937,11 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 600.0
-        },
-        "2026-12-28": {
-          "activity_ids": [
-            "21500081653",
-            "21500087713"
-          ],
-          "count": 2,
-          "distance": 0.0,
-          "elevation_gain": 0.0,
-          "moving_time": 1200.0
         }
       }
     }
   },
-  "generated_at": "2026-12-29T00:08:00.749126+00:00",
+  "generated_at": "2026-12-29T21:46:32.825630+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/57197",
   "repo": "Jacopx/git-sweaty",
@@ -38953,6 +38971,10 @@
     "MountainBikeRide": {
       "accent": "#f15bb5",
       "label": "Mountain Bike Ride"
+    },
+    "PhysicalTherapy": {
+      "accent": "#9b5de5",
+      "label": "Physical Therapy"
     },
     "Pickleball": {
       "accent": "#00f5d4",
@@ -39011,7 +39033,8 @@
     "VirtualRide",
     "Walk",
     "WeightTraining",
-    "Workout"
+    "Workout",
+    "PhysicalTherapy"
   ],
   "units": {
     "distance": "km",

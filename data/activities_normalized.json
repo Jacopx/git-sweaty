@@ -32129,10 +32129,10 @@
     "id": "21500081653",
     "moving_time": 600.0,
     "name": "Stretching mattutino",
-    "raw_activity_type": "WeightTraining",
-    "raw_type": "WeightTraining",
+    "raw_activity_type": "Workout",
+    "raw_type": "PhysicalTherapy",
     "start_date_local": "2026-12-28T07:30:54Z",
-    "type": "WeightTraining",
+    "type": "PhysicalTherapy",
     "year": 2026
   },
   {
@@ -32142,10 +32142,10 @@
     "id": "21500087713",
     "moving_time": 600.0,
     "name": "Stretching serale",
-    "raw_activity_type": "WeightTraining",
-    "raw_type": "WeightTraining",
+    "raw_activity_type": "Workout",
+    "raw_type": "PhysicalTherapy",
     "start_date_local": "2026-12-28T18:45:50Z",
-    "type": "WeightTraining",
+    "type": "PhysicalTherapy",
     "year": 2026
   },
   {
@@ -32159,6 +32159,19 @@
     "raw_type": "Walk",
     "start_date_local": "2026-12-28T20:26:12Z",
     "type": "Walk",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-29",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21513137056",
+    "moving_time": 600.0,
+    "name": "Evening Physical Therapy",
+    "raw_activity_type": "Workout",
+    "raw_type": "PhysicalTherapy",
+    "start_date_local": "2026-12-29T19:10:00Z",
+    "type": "PhysicalTherapy",
     "year": 2026
   }
 ]
