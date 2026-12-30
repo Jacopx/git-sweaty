@@ -32173,5 +32173,18 @@
     "start_date_local": "2026-12-29T19:10:00Z",
     "type": "PhysicalTherapy",
     "year": 2026
+  },
+  {
+    "date": "2026-12-30",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21524640990",
+    "moving_time": 900.0,
+    "name": "Afternoon Physical Therapy",
+    "raw_activity_type": "Workout",
+    "raw_type": "PhysicalTherapy",
+    "start_date_local": "2026-12-30T17:50:00Z",
+    "type": "PhysicalTherapy",
+    "year": 2026
   }
 ]

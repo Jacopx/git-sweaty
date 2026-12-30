@@ -17324,6 +17324,13 @@
       "subtype": "PhysicalTherapy",
       "type": "PhysicalTherapy",
       "year": 2026
+    },
+    {
+      "date": "2026-12-30",
+      "hour": 17,
+      "subtype": "PhysicalTherapy",
+      "type": "PhysicalTherapy",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -36842,6 +36849,15 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 600.0
+        },
+        "2026-12-30": {
+          "activity_ids": [
+            "21524640990"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 900.0
         }
       },
       "Pickleball": {
@@ -38941,7 +38957,7 @@
       }
     }
   },
-  "generated_at": "2026-12-29T21:46:32.825630+00:00",
+  "generated_at": "2026-12-30T23:28:39.285570+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/57197",
   "repo": "Jacopx/git-sweaty",
