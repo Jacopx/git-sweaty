@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T21:16:13.852550+00:00",
+  "generated_at": "2027-01-01T21:38:56.450803+00:00",
   "years": {
     "2016": {
       "AlpineSki": {
@@ -21620,6 +21620,19 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 600.0
+        }
+      }
+    },
+    "2027": {
+      "Hike": {
+        "2027-01-01": {
+          "activity_ids": [
+            "21545698202"
+          ],
+          "count": 1,
+          "distance": 6188.9,
+          "elevation_gain": 203.0,
+          "moving_time": 6326.0
         }
       }
     }

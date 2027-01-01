@@ -17331,6 +17331,13 @@
       "subtype": "PhysicalTherapy",
       "type": "PhysicalTherapy",
       "year": 2026
+    },
+    {
+      "date": "2027-01-01",
+      "hour": 13,
+      "subtype": "Hike",
+      "type": "Hike",
+      "year": 2027
     }
   ],
   "aggregates": {
@@ -38955,9 +38962,22 @@
           "moving_time": 600.0
         }
       }
+    },
+    "2027": {
+      "Hike": {
+        "2027-01-01": {
+          "activity_ids": [
+            "21545698202"
+          ],
+          "count": 1,
+          "distance": 6188.9,
+          "elevation_gain": 203.0,
+          "moving_time": 6326.0
+        }
+      }
     }
   },
-  "generated_at": "2026-12-31T21:16:13.871148+00:00",
+  "generated_at": "2027-01-01T21:38:56.472828+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/57197",
   "repo": "Jacopx/git-sweaty",
@@ -39068,6 +39088,7 @@
     2023,
     2024,
     2025,
-    2026
+    2026,
+    2027
   ]
 }

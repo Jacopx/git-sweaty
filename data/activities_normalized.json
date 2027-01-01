@@ -32186,5 +32186,18 @@
     "start_date_local": "2026-12-30T17:50:00Z",
     "type": "PhysicalTherapy",
     "year": 2026
+  },
+  {
+    "date": "2027-01-01",
+    "distance": 6188.9,
+    "elevation_gain": 203.0,
+    "id": "21545698202",
+    "moving_time": 6326.0,
+    "name": "E anche sto giro ritenetevi tutti augurati \ud83c\udf25\ufe0f",
+    "raw_activity_type": "Hike",
+    "raw_type": "Hike",
+    "start_date_local": "2027-01-01T13:52:38Z",
+    "type": "Hike",
+    "year": 2027
   }
 ]
